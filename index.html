@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sihan Sikder | Facebook Ads Strategist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader">
+            <div class="loader-inner"></div>
+            <div class="loading-text">Optimizing Performance...</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="nav-logo">
+                <div class="logo-icon">
+                    <span class="logo-f">F</span>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-name">Sihan Sikder</span>
+                    <span class="logo-title">Facebook Ads Strategist</span>
+                </div>
+            </a>
+            
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#case-studies" class="nav-link">Case Studies</a>
+                <a href="#process" class="nav-link">Process</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            
+            <div class="nav-actions">
+                <a href="https://wa.me/8801914795242" target="_blank" class="nav-cta">
+                    <i class="fab fa-whatsapp"></i> Free Audit
+                </a>
+            </div>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <div class="mobile-nav-logo">
+                <span class="logo-f">F</span>
+                <span>Sihan Sikder</span>
+            </div>
+            <button class="mobile-nav-close" id="mobileNavClose">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-nav-links">
+            <a href="#hero" class="mobile-nav-link active">
+                <i class="fas fa-home"></i> Home
+            </a>
+            <a href="#about" class="mobile-nav-link">
+                <i class="fas fa-user"></i> About
+            </a>
+            <a href="#services" class="mobile-nav-link">
+                <i class="fas fa-briefcase"></i> Services
+            </a>
+            <a href="#case-studies" class="mobile-nav-link">
+                <i class="fas fa-chart-line"></i> Case Studies
+            </a>
+            <a href="#process" class="mobile-nav-link">
+                <i class="fas fa-cogs"></i> Process
+            </a>
+            <a href="#contact" class="mobile-nav-link">
+                <i class="fas fa-envelope"></i> Contact
+            </a>
+        </div>
+        <div class="mobile-nav-footer">
+            <a href="https://wa.me/8801914795242" target="_blank" class="mobile-nav-cta">
+                <i class="fab fa-whatsapp"></i> Get Free Audit
+            </a>
+        </div>
+    </div>
+
+    <!-- Overlay -->
+    <div class="nav-overlay" id="navOverlay"></div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">
+                        <span class="badge-icon">🚀</span>
+                        <span class="badge-text">Data-Driven Facebook Ads Expert</span>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="title-line">Stop Wasting Money</span>
+                        <span class="title-line highlight">On Facebook Ads</span>
+                    </h1>
+                    <p class="hero-subtitle">
+                        I help e-commerce brands and SaaS companies reduce Facebook & Instagram ad waste by 40%+ through data-driven strategies, funnel optimization, and advanced tracking implementation.
+                    </p>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number" data-count="40">0</div>
+                            <div class="stat-label">Avg. ROAS Increase</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="2.5">0</div>
+                            <div class="stat-label">Million+ Ad Spend Managed</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number" data-count="50">0</div>
+                            <div class="stat-label">Clients Helped</div>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            <span class="btn-text">Book Free Strategy Call</span>
+                            <span class="btn-icon">→</span>
+                        </a>
+                        <a href="#case-studies" class="btn btn-secondary">
+                            <span class="btn-text">View Case Studies</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="ad-dashboard">
+                        <div class="dashboard-header">
+                            <div class="dashboard-logo">FB</div>
+                            <div class="dashboard-title">Ad Performance Dashboard</div>
+                        </div>
+                        <div class="dashboard-metrics">
+                            <div class="metric-card metric-positive">
+                                <div class="metric-value">+42%</div>
+                                <div class="metric-label">Conversions</div>
+                            </div>
+                            <div class="metric-card metric-positive">
+                                <div class="metric-value">-35%</div>
+                                <div class="metric-label">CPC</div>
+                            </div>
+                            <div class="metric-card metric-positive">
+                                <div class="metric-value">3.8x</div>
+                                <div class="metric-label">ROAS</div>
+                            </div>
+                        </div>
+                        <div class="chart-container">
+                            <div class="chart-bar" style="--height: 65%; --delay: 0"></div>
+                            <div class="chart-bar" style="--height: 85%; --delay: 0.1"></div>
+                            <div class="chart-bar" style="--height: 45%; --delay: 0.2"></div>
+                            <div class="chart-bar" style="--height: 75%; --delay: 0.3"></div>
+                            <div class="chart-bar" style="--height: 95%; --delay: 0.4"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Scroll to explore</span>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">About Me</span>
+                <h2 class="section-title">Turning Ad Spend into Revenue</h2>
+                <p class="section-subtitle">Data-driven Facebook & Instagram advertising expert focused on reducing waste and maximizing ROI</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-image">
+                    <div class="image-container">
+                        <div class="image-placeholder">
+                            <div class="image-content">
+                                <div class="avatar-circle">
+                                    <span class="avatar-initials">SS</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="image-decoration"></div>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>With over 5 years of specialized experience in Facebook and Instagram advertising, I've dedicated my career to helping businesses transform their ad spend into measurable revenue.</p>
+                        <p>My journey began with managing my own e-commerce stores, where I learned firsthand the pain points of wasted ad budgets and inaccurate tracking. This experience fueled my passion for data-driven optimization and precise measurement.</p>
+                        <p>Today, I combine technical expertise in advanced tracking implementation with strategic campaign optimization to deliver consistent results for my clients.</p>
+                    </div>
+                    <div class="about-skills">
+                        <div class="skill-tag">Facebook Ads</div>
+                        <div class="skill-tag">Instagram Ads</div>
+                        <div class="skill-tag">Funnel Analysis</div>
+                        <div class="skill-tag">Pixel Implementation</div>
+                        <div class="skill-tag">Server-Side Tracking</div>
+                        <div class="skill-tag">ROAS Optimization</div>
+                    </div>
+                    <div class="about-cta">
+                        <a href="#contact" class="btn btn-outline">
+                            <span class="btn-text">Let's Work Together</span>
+                            <span class="btn-icon">→</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section services-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">My Services</span>
+                <h2 class="section-title">Comprehensive Facebook Advertising Solutions</h2>
+                <p class="section-subtitle">End-to-end services to optimize your Facebook & Instagram advertising performance</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-search-dollar"></i>
+                    </div>
+                    <h3 class="service-title">Facebook Ad Audit</h3>
+                    <p class="service-description">Comprehensive analysis of your current campaigns, identifying performance gaps, budget waste, and optimization opportunities.</p>
+                    <ul class="service-features">
+                        <li>Campaign structure analysis</li>
+                        <li>Audience targeting review</li>
+                        <li>Budget allocation optimization</li>
+                        <li>Performance gap identification</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        <span>Get Audit</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-funnel-dollar"></i>
+                    </div>
+                    <h3 class="service-title">Funnel Optimization</h3>
+                    <p class="service-description">Identify exactly where customers drop off in your conversion funnel and implement data-driven fixes to improve conversion rates.</p>
+                    <ul class="service-features">
+                        <li>Customer journey mapping</li>
+                        <li>Drop-off point analysis</li>
+                        <li>Conversion rate optimization</li>
+                        <li>A/B testing implementation</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        <span>Optimize Funnel</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 class="service-title">Advanced Tracking Setup</h3>
+                    <p class="service-description">Proper implementation of Facebook Pixel, Conversions API, and server-side tracking for accurate data collection.</p>
+                    <ul class="service-features">
+                        <li>Facebook Pixel setup</li>
+                        <li>Conversions API integration</li>
+                        <li>Server-side tracking</li>
+                        <li>Event configuration</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        <span>Setup Tracking</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-title">Campaign Management</h3>
+                    <p class="service-description">End-to-end management of your Facebook & Instagram ad campaigns with ongoing optimization and reporting.</p>
+                    <ul class="service-features">
+                        <li>Full campaign management</li>
+                        <li>Daily optimization</li>
+                        <li>Performance reporting</li>
+                        <li>Budget scaling</li>
+                    </ul>
+                    <a href="#contact" class="service-cta">
+                        <span>Manage Campaigns</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section id="case-studies" class="section case-studies-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Case Studies</span>
+                <h2 class="section-title">Proven Results & Work Samples</h2>
+                <p class="section-subtitle">Real results from actual client campaigns showing the impact of data-driven optimization</p>
+            </div>
+            
+            <div class="case-studies-grid">
+                <!-- Case Study 1 -->
+                <div class="case-study-card">
+                    <div class="case-study-header">
+                        <div class="case-study-logo">EC</div>
+                        <div class="case-study-info">
+                            <span class="case-study-category">E-commerce</span>
+                            <h3 class="case-study-title">Fashion Brand ROAS Improvement</h3>
+                        </div>
+                    </div>
+                    <div class="case-study-content">
+                        <p class="case-study-description">
+                            Increased ROAS from 2.1x to 4.8x for a fashion e-commerce brand by optimizing audience targeting and implementing advanced tracking.
+                        </p>
+                        <div class="case-study-metrics">
+                            <div class="metric">
+                                <div class="metric-value">+129%</div>
+                                <div class="metric-label">ROAS Increase</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">-42%</div>
+                                <div class="metric-label">CPC Reduction</div>
+                            </div>
+                        </div>
+                        <div class="case-study-tags">
+                            <span class="tag">Facebook Ads</span>
+                            <span class="tag">Pixel Setup</span>
+                            <span class="tag">Audience Optimization</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="case-study-cta">
+                        <span>View Full Case Study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Case Study 2 -->
+                <div class="case-study-card">
+                    <div class="case-study-header">
+                        <div class="case-study-logo">SA</div>
+                        <div class="case-study-info">
+                            <span class="case-study-category">SaaS</span>
+                            <h3 class="case-study-title">B2B SaaS Lead Cost Reduction</h3>
+                        </div>
+                    </div>
+                    <div class="case-study-content">
+                        <p class="case-study-description">
+                            Reduced cost per lead by 58% for a B2B SaaS company through funnel optimization and server-side tracking implementation.
+                        </p>
+                        <div class="case-study-metrics">
+                            <div class="metric">
+                                <div class="metric-value">-58%</div>
+                                <div class="metric-label">Cost Per Lead</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">+85%</div>
+                                <div class="metric-label">Lead Quality</div>
+                            </div>
+                        </div>
+                        <div class="case-study-tags">
+                            <span class="tag">Lead Generation</span>
+                            <span class="tag">Funnel Analysis</span>
+                            <span class="tag">Server-Side Tracking</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="case-study-cta">
+                        <span>View Full Case Study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+                
+                <!-- Case Study 3 -->
+                <div class="case-study-card">
+                    <div class="case-study-header">
+                        <div class="case-study-logo">DB</div>
+                        <div class="case-study-info">
+                            <span class="case-study-category">D2C Brand</span>
+                            <h3 class="case-study-title">Direct-to-Consumer Scaling</h3>
+                        </div>
+                    </div>
+                    <div class="case-study-content">
+                        <p class="case-study-description">
+                            Scaled monthly ad spend from $10k to $50k while maintaining 4.2x ROAS through campaign restructuring and creative testing.
+                        </p>
+                        <div class="case-study-metrics">
+                            <div class="metric">
+                                <div class="metric-value">5x</div>
+                                <div class="metric-label">Scale</div>
+                            </div>
+                            <div class="metric">
+                                <div class="metric-value">4.2x</div>
+                                <div class="metric-label">Maintained ROAS</div>
+                            </div>
+                        </div>
+                        <div class="case-study-tags">
+                            <span class="tag">Campaign Scaling</span>
+                            <span class="tag">Creative Testing</span>
+                            <span class="tag">Budget Management</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="case-study-cta">
+                        <span>View Full Case Study</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="case-studies-cta">
+                <a href="#contact" class="btn btn-primary">
+                    <span class="btn-text">Request More Case Studies</span>
+                    <span class="btn-icon">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section id="process" class="section process-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">My Process</span>
+                <h2 class="section-title">A Systematic Approach to Ad Optimization</h2>
+                <p class="section-subtitle">Four-step methodology to identify waste, implement fixes, and scale profitable campaigns</p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Analyze & Audit</h3>
+                        <p class="step-description">
+                            Comprehensive review of current ad account, campaign structure, audience targeting, and tracking setup to identify performance gaps.
+                        </p>
+                        <ul class="step-features">
+                            <li>Ad account audit</li>
+                            <li>Performance analysis</li>
+                            <li>Tracking assessment</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Detect Waste & Issues</h3>
+                        <p class="step-description">
+                            Identify areas of budget waste, underperforming audiences, inefficient bidding, and funnel leaks draining your ad spend.
+                        </p>
+                        <ul class="step-features">
+                            <li>Budget waste analysis</li>
+                            <li>Funnel leak detection</li>
+                            <li>Audience performance review</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Implement & Track</h3>
+                        <p class="step-description">
+                            Apply optimizations, fix tracking issues, implement proper event tracking, and ensure accurate data collection for decisions.
+                        </p>
+                        <ul class="step-features">
+                            <li>Tracking implementation</li>
+                            <li>Campaign optimization</li>
+                            <li>Funnel fixes</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h3 class="step-title">Scale & Maintain</h3>
+                        <p class="step-description">
+                            Systematically scale winning strategies while maintaining efficiency, with ongoing optimization and performance monitoring.
+                        </p>
+                        <ul class="step-features">
+                            <li>Performance scaling</li>
+                            <li>Ongoing optimization</li>
+                            <li>Regular reporting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="section cta-section">
+        <div class="container">
+            <div class="cta-container">
+                <div class="cta-content">
+                    <span class="cta-label">Ready to Transform Your Ads?</span>
+                    <h2 class="cta-title">Get Your Free Facebook Ads Audit</h2>
+                    <p class="cta-description">
+                        Book a free 30-minute strategy call where we'll analyze your current Facebook ad performance and identify immediate opportunities for improvement.
+                    </p>
+                    <div class="cta-features">
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Comprehensive ad account review</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Specific optimization recommendations</span>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Actionable next steps</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cta-form">
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Business" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Tell me about your current ad challenges..." rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span class="btn-text">Request Free Audit</span>
+                            <span class="btn-icon">→</span>
+                        </button>
+                    </form>
+                    <div class="contact-alternative">
+                        <p>Or contact me directly:</p>
+                        <div class="contact-methods">
+                            <a href="https://wa.me/8801914795242" target="_blank" class="contact-method">
+                                <i class="fab fa-whatsapp"></i>
+                                <span>WhatsApp: +8801914795242</span>
+                            </a>
+                            <a href="mailto:sihan25700@gmail.com" class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <span>sihan25700@gmail.com</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-f">F</span>
+                        <span>Sihan Sikder</span>
+                    </div>
+                    <p class="footer-tagline">Data-Driven Facebook Advertising Expert</p>
+                    <p class="footer-description">
+                        Helping businesses reduce Facebook ad waste and maximize ROI through data-driven strategies and advanced tracking implementation.
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <a href="#hero" class="footer-link">Home</a>
+                    <a href="#about" class="footer-link">About</a>
+                    <a href="#services" class="footer-link">Services</a>
+                    <a href="#case-studies" class="footer-link">Case Studies</a>
+                    <a href="#process" class="footer-link">Process</a>
+                    <a href="#contact" class="footer-link">Contact</a>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 class="footer-heading">Contact Info</h4>
+                    <div class="contact-info">
+                        <a href="mailto:sihan25700@gmail.com" class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <span>sihan25700@gmail.com</span>
+                        </a>
+                        <a href="https://wa.me/8801914795242" target="_blank" class="contact-item">
+                            <i class="fab fa-whatsapp"></i>
+                            <span>+8801914795242</span>
+                        </a>
+                    </div>
+                    <div class="footer-social">
+                        <a href="https://www.facebook.com/sihansikder2021" target="_blank" class="social-link">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/sihan-sikder/" target="_blank" class="social-link">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="mailto:sihan25700@gmail.com" class="social-link">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="copyright">
+                    &copy; <span id="currentYear"></span> Sihan Sikder. All rights reserved.
+                </div>
+                <div class="footer-bottom-links">
+                    <a href="#privacy" class="footer-bottom-link">Privacy Policy</a>
+                    <a href="#terms" class="footer-bottom-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/8801914795242" target="_blank" class="float-whatsapp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="float-text">Chat on WhatsApp</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
